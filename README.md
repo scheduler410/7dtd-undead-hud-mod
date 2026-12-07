@@ -1,2 +1,46 @@
-# 7dtd-undead-studio
-Lightweight 64-bit Windows 10/11 configuration profile and preset manager (v2.6.2).
+# 7 Days to Die Craft From Containers, HUD Plus & XML Mod Pack (v2.6.2 · Windows 10/11 x64)
+
+![7 Days to Die Craft From Containers, HUD Plus & XML Mod Pack Banner](./assets/hero.svg)
+
+### [**⬇ Open 7 Days to Die Craft From Containers, HUD Plus & XML Mod Pack (v2.6.2) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+
+> **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
+
+---
+
+## Live Interface & Runtime Preview (`v2.6.2`)
+
+![7 Days to Die Craft From Containers, HUD Plus & XML Mod Pack UI Preview](./assets/interface_preview.svg)
+
+---
+
+## Configuration Profile (`./config/7dtd_undead_hud_mod.json`)
+
+```json
+{
+  "package": "7dtd-undead-hud-mod",
+  "target": "7 Days to Die Craft From Containers, HUD Plus & XML Mod Pack",
+  "version": "v2.6.2",
+  "arch": "x86_64",
+  "salt": "0836ef"
+}
+```
+
+## Repository Layout
+
+```text
+7dtd-undead-hud-mod/
+├── assets/hero.svg
+├── assets/interface_preview.svg
+├── config/7dtd_undead_hud_mod.json
+├── src/core_0836.cpp
+├── docs/RELEASE.md
+├── LICENSE
+└── README.md
+```
+
+---
+
+## Search Tags & Related Queries
+
+`7 days to die craft from containers, hud plus & xml mod pack` · `7dtd undead hud mod` · `7 days to die craft from containers, hud plus & xml mod pack v2.6.2` · `7 days to die craft from containers, hud plus & xml mod pack windows 11` · `7 days to die craft from containers, hud plus & xml mod pack x64` · `7 days to die craft from containers, hud plus & xml mod pack download` · `7 days to die craft from containers, hud plus & xml mod pack github` · `7 days to die craft from containers, hud plus & xml mod pack 2026` · `7 days to die craft from containers, hud plus & xml mod pack portable` · `7 days to die craft from containers, hud plus & xml mod pack setup`
