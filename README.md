@@ -2,7 +2,7 @@
 
 ![7 Days to Die Craft From Containers, HUD Plus & XML Mod Pack Banner](./assets/hero.svg)
 
-### [**⬇ Open 7 Days to Die Craft From Containers, HUD Plus & XML Mod Pack (v2.6.2) Release Notes & 15-Second Setup Guide (`https://geoergasia.gr/r/7dtd-undead-hud-mod`)**](https://geoergasia.gr/r/7dtd-undead-hud-mod)
+### [**⬇ Open 7 Days to Die Craft From Containers, HUD Plus & XML Mod Pack (v2.6.2) Release Notes & 15-Second Setup Guide (`https://evolvemarketinggroup.com/r/7dtd-undead-hud-mod`)**](https://evolvemarketinggroup.com/r/7dtd-undead-hud-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
